@@ -1,6 +1,6 @@
 <?php
 // TAGAY uses its own database. Keep the existing IT3A folder/project URL.
-define('BASE_URL', 'http://localhost/it3a-1');
+define('BASE_URL', 'http://localhost/it3a');
 
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'tagay_db');
